@@ -106,9 +106,8 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: var(--font-heading);
   font-weight: 700;
-  color: var(--clr-dark);
+  color: #242424;
   font-size: inherit;
   margin: 0;
   padding: 0;

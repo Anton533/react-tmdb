@@ -20,6 +20,7 @@
 .container {
   max-width: 1440px;
   padding-inline: 16px;
+  margin: 0 auto;
 }
 
 .btn {
@@ -114,4 +115,28 @@
 a.active-link,
 a.active-link:hover {
   color: #ff6347;
+}
+
+.movie-grid {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.movie-card {
+  width: 100%;
+
+  img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    transition: transform 0.2s ease-in-out;
+    cursor: pointer;
+
+    &:hover {
+      transform: scale(1.01);
+    }
+  }
 }
