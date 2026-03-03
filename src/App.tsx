@@ -8,6 +8,7 @@ import {
 } from "react-router";
 import { Layout } from "./ui/Layout";
 import { Movies } from "./ui/Movies";
+import { MovieDetails } from "./ui/MovieDetails";
 
 const router = createBrowserRouter(
   createRoutesFromElements(
@@ -16,6 +17,8 @@ const router = createBrowserRouter(
       <Route path="upcoming" element={<Movies category="upcoming" />} />
       <Route path="now-playing" element={<Movies category="now_playing" />} />
       <Route path="top-rated" element={<Movies category="top_rated" />} />
+
+      <Route path="/movie/:id" element={<MovieDetails />} />
     </Route>,
   ),
 );

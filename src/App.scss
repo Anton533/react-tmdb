@@ -140,3 +140,15 @@ a.active-link:hover {
     }
   }
 }
+
+.movie {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+  &__content {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+  }
+}
